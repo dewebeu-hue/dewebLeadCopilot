@@ -1,0 +1,9 @@
+▲ Next.js 16.2.9 (Turbopack)
+- Local:         http://127.0.0.1:3042
+- Network:       http://127.0.0.1:3042
+✓ Ready in 525ms
+
+ GET / 200 in 498ms (next.js: 192ms, application-code: 306ms)
+ GET /leads/new 200 in 144ms (next.js: 33ms, application-code: 111ms)
+ GET /leads/lead_qa_dental_studio_g8o1cp 200 in 566ms (next.js: 534ms, application-code: 31ms)
+ GET /followups 200 in 603ms (next.js: 519ms, application-code: 84ms)

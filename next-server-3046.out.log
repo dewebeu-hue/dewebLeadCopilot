@@ -1,0 +1,12 @@
+▲ Next.js 16.2.9 (Turbopack)
+- Local:         http://127.0.0.1:3046
+- Network:       http://127.0.0.1:3046
+✓ Ready in 540ms
+
+ GET / 200 in 1443ms (next.js: 1137ms, application-code: 306ms)
+ GET / 200 in 111ms (next.js: 4ms, application-code: 107ms)
+ GET /settings 200 in 618ms (next.js: 490ms, application-code: 128ms)
+ GET /leads/new 200 in 130ms (next.js: 32ms, application-code: 98ms)
+ GET /leads/lead_qa_servis_rijeka_npxx4a 200 in 583ms (next.js: 546ms, application-code: 36ms)
+ GET /leads 200 in 184ms (next.js: 32ms, application-code: 152ms)
+ GET / 200 in 86ms (next.js: 3ms, application-code: 82ms)

@@ -1,0 +1,6 @@
+▲ Next.js 16.2.9 (Turbopack)
+- Local:         http://127.0.0.1:3047
+- Network:       http://127.0.0.1:3047
+✓ Ready in 606ms
+
+ GET / 200 in 516ms (next.js: 194ms, application-code: 322ms)

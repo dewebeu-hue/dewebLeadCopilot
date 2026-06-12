@@ -1,0 +1,11 @@
+▲ Next.js 16.2.9 (Turbopack)
+- Local:         http://127.0.0.1:3043
+- Network:       http://127.0.0.1:3043
+✓ Ready in 522ms
+
+ GET / 200 in 512ms (next.js: 199ms, application-code: 313ms)
+ GET / 200 in 102ms (next.js: 4ms, application-code: 99ms)
+ GET /leads/new 200 in 133ms (next.js: 31ms, application-code: 101ms)
+ GET /leads/lead_qa_dental_studio_w5wcq8 200 in 576ms (next.js: 544ms, application-code: 32ms)
+ GET /followups 200 in 113ms (next.js: 33ms, application-code: 80ms)
+ GET /funnel 200 in 571ms (next.js: 451ms, application-code: 120ms)
